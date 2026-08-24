@@ -1,0 +1,11 @@
+Banking Application - User Login
+
+User Story:
+As a banking customer, I want to log in securely
+so that I can access my bank account.
+
+Login Features:
+1. Customer enters username.
+2. Customer enters password.
+3. System validates the credentials.
+4. Customer is given access to the account.
